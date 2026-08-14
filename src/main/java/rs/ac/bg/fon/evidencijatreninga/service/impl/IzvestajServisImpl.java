@@ -35,7 +35,7 @@ public class IzvestajServisImpl implements IzvestajServis {
     }
 
     @Override
-    public IzvestajEvaluacijaTrkacaDto izvezIzvestaj(Long idTrkac) {
+    public IzvestajEvaluacijaTrkacaDto izveziIzvestaj(Long idTrkac) {
         Trkac trkac = trkacRepository.findById(idTrkac)
                 .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Trkač ne postoji"));
 

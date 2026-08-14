@@ -15,7 +15,8 @@
     <artifactId>evidencija-treninga-maven</artifactId>
     <version>1.0.0</version>
     <name>evidencija-treninga-maven</name>
-    <description>Evidencija treninga - projektni rad iz predmeta Softverski alati</description>
+    <description>Evidencija treninga
+    </description>
 
     <properties>
         <java.version>21</java.version>

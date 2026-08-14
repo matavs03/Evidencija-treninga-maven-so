@@ -60,10 +60,10 @@ class IzvestajServisImplTest {
     }
 
     @Test
-    void testIzvezIzvestaj() throws Exception {
+    void testIzveziIzvestaj() throws Exception {
         when(trkacRepository.findById(1L)).thenReturn(Optional.of(trkacSaEvaluacijama()));
 
-        IzvestajEvaluacijaTrkacaDto rezultat = izvestajServis.izvezIzvestaj(1L);
+        IzvestajEvaluacijaTrkacaDto rezultat = izvestajServis.izveziIzvestaj(1L);
 
         assertEquals(1L, rezultat.idTrkac());
         assertEquals("Ana Anic", rezultat.imePrezime());
@@ -73,10 +73,10 @@ class IzvestajServisImplTest {
     }
 
     @Test
-    void testIzvezIzvestajTrkacNePostoji() {
+    void testIzveziIzvestajTrkacNePostoji() {
         when(trkacRepository.findById(99L)).thenReturn(Optional.empty());
 
-        ResponseStatusException ex = assertThrows(ResponseStatusException.class, () -> izvestajServis.izvezIzvestaj(99L));
+        ResponseStatusException ex = assertThrows(ResponseStatusException.class, () -> izvestajServis.izveziIzvestaj(99L));
 
         assertEquals(HttpStatus.NOT_FOUND, ex.getStatusCode());
         assertEquals("Trkač ne postoji", ex.getReason());
@@ -85,7 +85,7 @@ class IzvestajServisImplTest {
     @Test
     void testUcitajIzvestaj() {
         when(trkacRepository.findById(1L)).thenReturn(Optional.of(trkacSaEvaluacijama()));
-        izvestajServis.izvezIzvestaj(1L);
+        izvestajServis.izveziIzvestaj(1L);
 
         IzvestajEvaluacijaTrkacaDto rezultat = izvestajServis.ucitajIzvestaj(1L);
 

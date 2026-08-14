@@ -21,7 +21,7 @@ public class IzvestajController {
 
     @PostMapping
     public IzvestajEvaluacijaTrkacaDto izvezIzvestaj(@PathVariable Long idTrkac) {
-        return izvestajServis.izvezIzvestaj(idTrkac);
+        return izvestajServis.izveziIzvestaj(idTrkac);
     }
 
     @GetMapping

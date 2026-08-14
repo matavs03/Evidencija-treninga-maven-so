@@ -19,7 +19,7 @@ public interface IzvestajServis {
      * @throws org.springframework.web.server.ResponseStatusException ako trkac sa zadatim id-jem ne postoji (HTTP 404 NOT_FOUND),
      *         ili ako dodje do greske pri upisu u fajl (HTTP 500 INTERNAL_SERVER_ERROR)
      */
-    IzvestajEvaluacijaTrkacaDto izvezIzvestaj(Long idTrkac);
+    IzvestajEvaluacijaTrkacaDto izveziIzvestaj(Long idTrkac);
 
     /**
      * Ucitava prethodno izvezeni izvestaj o evaluacijama trkaca iz JSON fajla na disku.
