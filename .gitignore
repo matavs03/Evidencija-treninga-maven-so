@@ -22,3 +22,6 @@ target/
 ### Windows ###
 Thumbs.db
 desktop.ini
+
+bin/
+.claude/
